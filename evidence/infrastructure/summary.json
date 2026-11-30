@@ -1,7 +1,7 @@
 {
   "active_edges": 25429,
   "as_of_date": "2026-11-30",
-  "edges": 27293,
+  "edges": 27299,
   "node_kinds": {
     "asn": 60,
     "dataset": 1,
@@ -21,7 +21,7 @@
     "mail_routed_to": 2944,
     "observed_in_web_archive": 876,
     "originated_by": 259,
-    "presents_certificate": 2493,
+    "presents_certificate": 2499,
     "registered_via": 1376,
     "resolves_to": 5923,
     "soa_authority": 1505
