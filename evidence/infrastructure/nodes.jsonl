@@ -9409,6 +9409,7 @@
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:35:e152:d7f1:8cc8:594e:27c7","schema_version":1,"value":"2a02:4780:35:e152:d7f1:8cc8:594e:27c7"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:35:ff01:ea9f:b0e4:162c:2e8a","schema_version":1,"value":"2a02:4780:35:ff01:ea9f:b0e4:162c:2e8a"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:3f:1915:0:1f99:fadd:10","schema_version":1,"value":"2a02:4780:3f:1915:0:1f99:fadd:10"}
+{"kind":"ip_address","node_id":"ip_address:2a02:4780:42:2e46:d1bd:836d:260c:bf9f","schema_version":1,"value":"2a02:4780:42:2e46:d1bd:836d:260c:bf9f"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:42:3f21:32ba:fc3:d743:f551","schema_version":1,"value":"2a02:4780:42:3f21:32ba:fc3:d743:f551"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:42:6bc2:d21e:cc81:f13e:2aaf","schema_version":1,"value":"2a02:4780:42:6bc2:d21e:cc81:f13e:2aaf"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:42:813a:b62e:f355:3284:c070","schema_version":1,"value":"2a02:4780:42:813a:b62e:f355:3284:c070"}
@@ -9440,8 +9441,10 @@
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:45:a2cc:4a7e:6a2c:521d:1294","schema_version":1,"value":"2a02:4780:45:a2cc:4a7e:6a2c:521d:1294"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:45:a826:618a:88f7:191d:fceb","schema_version":1,"value":"2a02:4780:45:a826:618a:88f7:191d:fceb"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:45:c189:1da7:96ec:d701:f806","schema_version":1,"value":"2a02:4780:45:c189:1da7:96ec:d701:f806"}
+{"kind":"ip_address","node_id":"ip_address:2a02:4780:45:db5e:d1ca:9b79:a779:b87a","schema_version":1,"value":"2a02:4780:45:db5e:d1ca:9b79:a779:b87a"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:45:f539:9c35:145a:8902:9e77","schema_version":1,"value":"2a02:4780:45:f539:9c35:145a:8902:9e77"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:80:24ec:f98f:606:b768:34eb","schema_version":1,"value":"2a02:4780:80:24ec:f98f:606:b768:34eb"}
+{"kind":"ip_address","node_id":"ip_address:2a02:4780:80:f05a:55b5:19a4:42f3:d2ca","schema_version":1,"value":"2a02:4780:80:f05a:55b5:19a4:42f3:d2ca"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:84:14e6:9de8:e176:3e56:d4cb","schema_version":1,"value":"2a02:4780:84:14e6:9de8:e176:3e56:d4cb"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:84:1be5:fd9c:3646:6d87:88e9","schema_version":1,"value":"2a02:4780:84:1be5:fd9c:3646:6d87:88e9"}
 {"kind":"ip_address","node_id":"ip_address:2a02:4780:84:259c:9ba3:d39c:84eb:5700","schema_version":1,"value":"2a02:4780:84:259c:9ba3:d39c:84eb:5700"}
