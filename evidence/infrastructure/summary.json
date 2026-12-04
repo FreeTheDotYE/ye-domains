@@ -1,7 +1,7 @@
 {
   "active_edges": 25464,
   "as_of_date": "2026-12-04",
-  "edges": 27466,
+  "edges": 27471,
   "node_kinds": {
     "asn": 60,
     "dataset": 1,
@@ -10,9 +10,9 @@
     "ip_address": 971,
     "network_prefix": 258,
     "registrar": 2,
-    "tls_certificate": 1343
+    "tls_certificate": 1344
   },
-  "nodes": 11420,
+  "nodes": 11421,
   "relations": {
     "cname_to": 725,
     "contains_hostname": 6737,
@@ -21,7 +21,7 @@
     "mail_routed_to": 2944,
     "observed_in_web_archive": 904,
     "originated_by": 260,
-    "presents_certificate": 2625,
+    "presents_certificate": 2630,
     "registered_via": 1376,
     "resolves_to": 5923,
     "soa_authority": 1505
